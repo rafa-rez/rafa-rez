@@ -1,4 +1,4 @@
-# Hi, I'm Rafael Rezende 👋
+# Hey there! My name is Rafael Rezende!! 👋
 
 **Computer Science @ UFLA** · **AI, Data & Cloud Engineer**
 
